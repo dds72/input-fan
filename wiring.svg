@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840">
+<style>
+text{font-family:Arial,sans-serif;font-size:18px;fill:#17334a}
+.head{font-weight:bold;font-size:23px}
+.tag{font-weight:bold;font-size:16px;letter-spacing:1px}
+.small{font-size:16px}
+.box{fill:white;stroke:#9bafbf;stroke-width:2}
+path{fill:none;stroke-width:4}
+</style>
+<rect width="1200" height="840" fill="white"/>
+<text x="40" y="52" style="font-size:34px;font-weight:bold">Almaz 125  /  Bluetooth fan control</text>
+<text x="1160" y="48" text-anchor="end" class="tag" style="fill:#a33b16">PROPOSAL   •   VERIFY BEFORE POWER</text>
+<rect x="30" y="78" width="1140" height="334" rx="14" fill="#fff5ea"/>
+<text x="54" y="112" class="tag" style="fill:#923815">01    MAINS   /   PROTECTED FEED AFTER DISCONNECT</text>
+<text x="1145" y="112" text-anchor="end" class="small">Functional schematic • Physical order shown below</text>
+<rect class="box" x="360" y="139" width="370" height="120" rx="9"/>
+<text x="380" y="170" class="head">RobotDyn  /  CH1</text>
+<text x="380" y="202">AC-L  /  line in</text><text x="710" y="202" text-anchor="end">L-1  /  fan line</text>
+<text x="380" y="241">AC-N  /  neutral</text>
+<rect class="box" x="912" y="139" width="230" height="120" rx="9"/>
+<text x="932" y="170" class="head">Almaz 125</text>
+<text x="932" y="202">L</text><text x="932" y="241">N</text>
+<text x="1118" y="224" text-anchor="end">17 W / 85 mA</text>
+<rect class="box" x="360" y="294" width="370" height="103" rx="9"/>
+<text x="380" y="321">AC L</text><text x="380" y="351">AC N</text><text x="380" y="381">PE</text>
+<text x="500" y="338" class="head">5 V supply</text><text x="500" y="367">Always powered</text>
+<text x="754" y="341">+5 V and return</text><text x="754" y="366">to 5V and GND pins below</text>
+<text x="54" y="202">L    Line</text><text x="54" y="241">N   Neutral</text><text x="54" y="381">PE   Earth</text>
+<path stroke="#984021" d="M170 196H360 M205 196V315H360 M730 196H912"/>
+<circle cx="205" cy="196" r="6" fill="#984021"/>
+<path stroke="#fff5ea" style="stroke-width:10" d="M197 235 Q205 220 213 235"/>
+<path stroke="#1465ab" d="M170 235H197 Q205 220 213 235 H360 M255 235V345H360 M255 276H825V235H912"/>
+<g fill="#1465ab"><circle cx="255" cy="235" r="6"/><circle cx="255" cy="276" r="6"/></g>
+<path stroke="#188252" d="M170 375H360"/>
+<text x="55" y="448" class="tag">ISOLATION   /   Verify both modules. Keep mains and logic wiring separate. Never connect AC N to logic GND.</text>
+<rect x="30" y="470" width="1140" height="249" rx="14" fill="#eaf4f7"/>
+<text x="54" y="505" class="tag">02    LOW VOLTAGE   /   PHONE VIA BLE TO ESP32-C3</text>
+<rect class="box" x="54" y="529" width="198" height="155" rx="9"/>
+<text x="73" y="565" class="head">5 V supply</text><text x="73" y="604">+V</text><text x="73" y="643">−V</text>
+<path stroke="#ba3446" d="M252 598H360"/>
+<path stroke="#394857" d="M252 637H360"/>
+<text x="306" y="585" text-anchor="middle" class="small">+5 V</text><text x="306" y="661" text-anchor="middle" class="small">GND</text>
+<rect class="box" x="360" y="529" width="300" height="155" rx="9"/>
+<text x="379" y="563" class="head">ESP32-C3</text><text x="379" y="604">5V</text><text x="379" y="643">GND</text>
+<rect class="box" x="912" y="529" width="230" height="155" rx="9"/>
+<g text-anchor="end"><text x="641" y="562">3V3</text><text x="641" y="597">GND</text><text x="641" y="632">GPIO4</text><text x="641" y="667">GPIO5</text></g>
+<text x="932" y="562">VCC</text><text x="932" y="597">GND</text><text x="932" y="632">Z-C  /  output</text><text x="932" y="667">D1  /  trigger</text>
+<text x="1142" y="505" text-anchor="end" class="tag">SAME ROBOTDYN MODULE</text>
+<path stroke="#ba3446" d="M660 556H912"/>
+<path stroke="#394857" d="M660 591H912"/>
+<path stroke="#007971" d="M660 626H912 M677 618L664 626L677 634"/>
+<path stroke="#7741aa" d="M660 661H912 M895 653L908 661L895 669"/>
+<text x="48" y="748" class="tag">PHOTO 3    /    SCREWS AT BOTTOM</text>
+<rect x="48" y="758" width="127" height="34" rx="4" fill="#1465ab"/><text x="113" y="781" text-anchor="middle" style="fill:white;font-weight:bold">L-2</text>
+<rect x="178" y="758" width="127" height="34" rx="4" fill="#1465ab"/><text x="243" y="781" text-anchor="middle" style="fill:white;font-weight:bold">L-1</text>
+<rect x="308" y="758" width="127" height="34" rx="4" fill="#107455"/><text x="373" y="781" text-anchor="middle" style="fill:white;font-weight:bold">AC-L</text>
+<rect x="438" y="758" width="127" height="34" rx="4" fill="#107455"/><text x="503" y="781" text-anchor="middle" style="fill:white;font-weight:bold">AC-N</text>
+<text x="630" y="748" class="tag">PHOTO 2    /    HEADER AT BOTTOM</text>
+<rect x="630" y="758" width="101" height="34" rx="4" fill="#20384c"/><text x="682" y="781" text-anchor="middle" style="fill:white;font-weight:bold">VCC</text>
+<rect x="734" y="758" width="101" height="34" rx="4" fill="#20384c"/><text x="786" y="781" text-anchor="middle" style="fill:white;font-weight:bold">GND</text>
+<rect x="838" y="758" width="101" height="34" rx="4" fill="#20384c"/><text x="890" y="781" text-anchor="middle" style="fill:white;font-weight:bold">Z-C</text>
+<rect x="942" y="758" width="101" height="34" rx="4" fill="#20384c"/><text x="994" y="781" text-anchor="middle" style="fill:white;font-weight:bold">D1</text>
+<rect x="1046" y="758" width="101" height="34" rx="4" fill="#20384c"/><text x="1098" y="781" text-anchor="middle" style="fill:white;font-weight:bold">D2</text>
+<text x="48" y="822" class="small">Views differ by 180°. Leave L-2 empty. Before power, verify motor compatibility, minimum load, protection and earthing.</text>
+</svg>
