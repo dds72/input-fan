@@ -4,7 +4,7 @@ Connect to **Input Fan** in a Bluetooth Low Energy (BLE) app. No PIN or pairing 
 
 **Keep the connection open while the fan runs.** The controller requests OFF when it detects a disconnect. To stop deliberately, send `SPEED:0` before disconnecting.
 
-> **First use** — This fan previously started unexpectedly. Keep mains disconnected until an electrician has checked the cause, motor compatibility and safe startup. On USB alone you can check status and OFF. The three speed presets have not been tested on the motor. Bluetooth OFF leaves mains present.
+> **First use** — This fan previously started unexpectedly. Keep mains disconnected until an electrician has checked the cause, motor compatibility and safe startup. On USB alone you can check status and OFF. The revised medium setting still needs a motor test. Bluetooth OFF leaves mains present.
 
 ## From a phone
 

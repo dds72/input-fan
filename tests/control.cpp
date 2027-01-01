@@ -34,7 +34,7 @@ int main() {
     for(auto invalid: {"", "SPEED:4", "SPEED:-1", "SPEED:1x", "ON"})
         assert(parseCommand(invalid).type==CommandType::Invalid);
     simulate(0,Speed::Low,3500);
-    simulate(UINT32_MAX-100000,Speed::Medium,2400);
+    simulate(UINT32_MAX-100000,Speed::Medium,3000);
     simulate(0,Speed::High,600);
     simulate(UINT32_MAX-2100100,Speed::High,600);
     PhaseControl f;

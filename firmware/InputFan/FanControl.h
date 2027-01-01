@@ -49,10 +49,10 @@ public:
         // Saturate the startup interval so micros() wrap cannot repeat the boost.
         if (now - started_ >= 2000000) started_ = now - 2000000;
         const Speed speed = active(now);
-        const uint32_t delayUs = speed == Speed::High ? 600 : speed == Speed::Medium ? 2400 : 3500;
-        // Motor current can lag the Z-C voltage edge. Keep high (including
-        // startup) asserted through the entire working medium trigger window.
-        const uint32_t endUs = speed == Speed::Low ? 3800 : 2700;
+        // A longer high pulse also covers lagging motor current at startup.
+        // Adjust the medium delay independently of the high pulse width.
+        const uint32_t delayUs = speed == Speed::High ? 600 : speed == Speed::Medium ? 3000 : 3500;
+        const uint32_t endUs = delayUs + (speed == Speed::High ? 2100 : 300);
         const uint32_t elapsed = now - lastEdge_;
         return elapsed >= delayUs && elapsed < endUs;
     }
